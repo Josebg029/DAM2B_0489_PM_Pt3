@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Life Cycle Counter</string>
+    <string name="title">Life Cycle Counter of an Activity</string>
+    <string name="on_create_text">onCreate() = %1$d</string>
+    <string name="on_start_text">onStart() = %1$d</string>
+    <string name="on_restart_text">onRestart() = %1$d</string>
+    <string name="on_resume_text">onResume() = %1$d</string>
+    <string name="on_pause_text">onPause() = %1$d</string>
+    <string name="on_stop_text">onStop() = %1$d</string>
+    <string name="on_destroy_text">onDestroy() = %1$d</string>
+</resources>
